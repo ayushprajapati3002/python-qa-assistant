@@ -1,0 +1,7 @@
+[tool.pytest.ini_options]
+addopts = "-p no:warnings"
+filterwarnings = [
+    "ignore::DeprecationWarning:chromadb",
+    "ignore::DeprecationWarning:starlette",
+    "ignore:Using `httpx`:DeprecationWarning",
+]

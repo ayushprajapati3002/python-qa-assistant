@@ -1,0 +1,44 @@
+# Data & Vector Store
+data/*.csv
+data/*.zip
+chroma_db/
+
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.venv/
+venv/
+env/
+
+# Jupyter
+notebooks/.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temp files from earlier
+extract_pdfs.py
+extract.js
+read_pdfs.html
+
+# Misc
+*.log
