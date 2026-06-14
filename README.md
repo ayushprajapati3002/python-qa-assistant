@@ -11,6 +11,8 @@ pinned: false
 
 A Retrieval-Augmented Generation (RAG) system built with FastAPI, LangChain, and ChromaDB that answers Python programming questions using Stack Overflow data.
 
+**Live Demo**: [https://huggingface.co/spaces/AyushDaiyya/python-qa-assistant](https://huggingface.co/spaces/AyushDaiyya/python-qa-assistant)
+
 ## Setup Instructions
 
 1. Clone the repository and create a virtual environment:
